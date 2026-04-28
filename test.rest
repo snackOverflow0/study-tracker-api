@@ -1,0 +1,38 @@
+POST http://localhost:3000/register
+Content-Type: application/json
+
+{
+  "name": "Christopher",
+  "email": "castelochristopher00@gmail.com",
+  "password": "123456"
+}
+
+###
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "email": "castelochristopher00@gmail.com",
+  "password": "123456"
+}
+
+###
+GET http://localhost:3000/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzc3MzkyOTI1LCJleHAiOjE3NzczOTY1MjV9.E925Ov53KuDnZeYZX4jDewQeBFFYnPBAmGFogYdbfWk
+
+###
+POST http://localhost:3000/logs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzc3MzkyOTI1LCJleHAiOjE3NzczOTY1MjV9.E925Ov53KuDnZeYZX4jDewQeBFFYnPBAmGFogYdbfWk
+Content-Type: application/json
+
+{
+  "action": "Studied Node.js"
+}
+
+###
+GET http://localhost:3000/logs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzc3MzkyOTI1LCJleHAiOjE3NzczOTY1MjV9.E925Ov53KuDnZeYZX4jDewQeBFFYnPBAmGFogYdbfWk
+
+###
+GET http://localhost:3000/streak
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzc3MzkyOTI1LCJleHAiOjE3NzczOTY1MjV9.E925Ov53KuDnZeYZX4jDewQeBFFYnPBAmGFogYdbfWk
